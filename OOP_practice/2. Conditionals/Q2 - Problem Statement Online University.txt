@@ -1,0 +1,39 @@
+Problem Statement: Online University Exam Grading System
+-------------------------------------------------------------
+
+You have been tasked with designing a system for an online university exam grading system.
+The system will calculate the final grade of a student based on their exam score, attendance, and whether they have completed any extra credit assignments.
+The grade can be affected by multiple factors, and there are several nested conditions to evaluate.
+
+Grading Rules:
+	1. Final Grade Calculation:
+	 	- Exam Score: The exam score is a value between 0 and 100.
+		- Perfect attendance = 12 meetings
+		- Extra Credit: If the student has completed extra credit assignments, they earn 5 extra points in the final grade
+
+		Final Grade = 80% of exam score + 20% of attendance percentage
+
+	2. Conditions for Passing the Exam:
+		The student must have:
+			- At least 60 on the final grade.
+			- At least 70% of attendance number of meetings.
+			- If the exam score is less than 60, the student must have completed extra credit assignments to pass.
+			- If the student has above 80 in the exam score, their attendance requirement is reduced to 50%.
+
+	3. Grade Determination:
+		After calculating the final grade:
+			If the final grade is 90% or more, the student gets an A.
+			If the final grade is 80% to 89%, the student gets a B.
+			If the final grade is 70% to 79%, the student gets a C.
+			If the final grade is below 70%, the student gets a F.
+
+	4. Additional Notes:
+		If the student doesn't meet the passing conditions, they should receive a "Fail" grade.
+		A student cannot pass if they have less than 50% attendance, even if their final grade calculation is above 40%.
+
+Input Requirements:
+--------------------
+Exam Score
+No. of Meetings Attended
+Extra credit completion (true or false)
+
